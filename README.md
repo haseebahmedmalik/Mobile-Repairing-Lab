@@ -112,16 +112,16 @@ The website uses Bootstrap's responsive grid system to provide a layout that wor
 
 Possible improvements include:
 
-Add a real contact form
-Add WhatsApp contact functionality
-Add service pricing
-Add customer reviews
-Add an online appointment/booking system
-Improve accessibility
-Add SEO metadata
-Optimize images and videos
-Add animations and transitions
-Deploy the website using GitHub Pages
+- Add a real contact form
+- Add WhatsApp contact functionality
+- Add service pricing
+- Add customer reviews
+- Add an online appointment/booking system
+- Improve accessibility
+- Add SEO metadata
+- Optimize images and videos
+- Add animations and transitions
+- Deploy the website using GitHub Pages
 
 ## 👨‍💻 Author
 
